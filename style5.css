@@ -1,0 +1,103 @@
+.face{
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    border-radius: 50%;
+    
+}
+.mouth{
+    height: 75px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    top: 250px;
+    left: 110px;
+    border-radius: 0 0 50px 50px;
+     
+}
+.lefteye,.righteye{
+    height: 75px;
+    width: 75px;
+    background-color: black;
+    border-radius: 50px;
+    display: inline-block;
+    position: absolute;
+    left: 100px;
+    top: 100px;
+    
+}
+.righteye{
+    position: absolute;
+    left: 250px;
+    
+}
+
+.leftpupil,.rightpupil{
+    height: 25px;
+    width: 25px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+     left: 125px;
+    top: 125px;
+    
+}
+.leftpupil{
+    left: 150px;
+    
+    
+}
+.rightpupil{
+    left: 250px;
+    
+    
+}
+.nose{
+    height: 25px;
+    width: 50px;
+    background-color: orange;
+    position: absolute;
+    top: 200px;
+    left: 185px;
+    border-radius: 0 0 40px 40px;
+    
+}
+.leftbrow,.rightbrow{
+    height: 10px;
+    width: 75px;
+    background-color: black;
+    position: absolute;
+    top: 75px;
+    left: 100px;
+    
+    
+}
+.rightbrow{
+    left: 250px;
+     
+}
+.leftbrow:hover{
+    transform: rotate(-20deg);
+    transition: 0.5s;
+     
+}
+.rightbrow:hover{
+    transform: rotate(20deg);
+    transition: 0.5s;
+    
+}
+.mouth:hover{
+    transform: rotate(180deg);
+    transition: 0.5s;
+    
+}
+.face:hover{
+    transform: rotate(360deg);
+    transition: 0.5s;
+    
+}
+.face:hover .lefteye{
+    transform: rotate(360deg);
+    transition: 0.5s;
+    
+}
